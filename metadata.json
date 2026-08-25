@@ -1,0 +1,6 @@
+{
+  "name": "RExchange - Campus Trust & Resource Network",
+  "description": "High-trust campus resource and skill exchange network with verified student trust tiers, smart matching radar, community need board, and campus pulse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
